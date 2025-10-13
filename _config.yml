@@ -7,3 +7,7 @@ url: https://just-the-docs.github.io
 # Search placeholder customization
 search:
   placeholder: Search UniMaaS Wiki
+
+# External links shown in the header
+aux_links:
+  Project Website: https://unimaas-project.eu/
